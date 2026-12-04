@@ -1,0 +1,294 @@
+{
+    "dataReferencia": "2026-12-01",
+    "empresas": [
+        {
+            "empresa_id": "EMP-001",
+            "nome_fantasia": "Empresa Ficticia 01",
+            "segmento": "Servicos"
+        },
+        {
+            "empresa_id": "EMP-002",
+            "nome_fantasia": "Empresa Ficticia 02",
+            "segmento": "Comercio"
+        },
+        {
+            "empresa_id": "EMP-003",
+            "nome_fantasia": "Empresa Ficticia 03",
+            "segmento": "Industria"
+        },
+        {
+            "empresa_id": "EMP-004",
+            "nome_fantasia": "Empresa Ficticia 04",
+            "segmento": "Servicos"
+        },
+        {
+            "empresa_id": "EMP-005",
+            "nome_fantasia": "Empresa Ficticia 05",
+            "segmento": "Comercio"
+        },
+        {
+            "empresa_id": "EMP-006",
+            "nome_fantasia": "Empresa Ficticia 06",
+            "segmento": "Industria"
+        }
+    ],
+    "solicitacoes": [
+        {
+            "solicitacao_id": "SOL-001",
+            "empresa_id": "EMP-001",
+            "tipo": "Revisao",
+            "descricao": "Pedido ficticio 01",
+            "prioridade": "Alta",
+            "data_abertura": "2026-11-23",
+            "prazo_desejado": "2026-11-29",
+            "comercial_id": "COM-02"
+        },
+        {
+            "solicitacao_id": "SOL-002",
+            "empresa_id": "EMP-002",
+            "tipo": "Atualizacao",
+            "descricao": "Pedido ficticio 02",
+            "prioridade": "Normal",
+            "data_abertura": "2026-11-23",
+            "prazo_desejado": "2026-11-30",
+            "comercial_id": "COM-03"
+        },
+        {
+            "solicitacao_id": "SOL-003",
+            "empresa_id": "EMP-003",
+            "tipo": "Nova analise",
+            "descricao": "Pedido ficticio 03",
+            "prioridade": "Alta",
+            "data_abertura": "2026-11-23",
+            "prazo_desejado": "2026-12-01",
+            "comercial_id": "COM-01"
+        },
+        {
+            "solicitacao_id": "SOL-004",
+            "empresa_id": "EMP-004",
+            "tipo": "Revisao",
+            "descricao": "Pedido ficticio 04",
+            "prioridade": "Normal",
+            "data_abertura": "2026-11-23",
+            "prazo_desejado": "2026-12-02",
+            "comercial_id": "COM-02"
+        },
+        {
+            "solicitacao_id": "SOL-005",
+            "empresa_id": "EMP-005",
+            "tipo": "Atualizacao",
+            "descricao": "Pedido ficticio 05",
+            "prioridade": "Alta",
+            "data_abertura": "2026-11-23",
+            "prazo_desejado": "2026-12-03",
+            "comercial_id": "COM-03"
+        },
+        {
+            "solicitacao_id": "SOL-006",
+            "empresa_id": "EMP-006",
+            "tipo": "Nova analise",
+            "descricao": "Pedido ficticio 06",
+            "prioridade": "Normal",
+            "data_abertura": "2026-11-23",
+            "prazo_desejado": "2026-12-04",
+            "comercial_id": "COM-01"
+        },
+        {
+            "solicitacao_id": "SOL-007",
+            "empresa_id": "EMP-001",
+            "tipo": "Revisao",
+            "descricao": "Pedido ficticio 07",
+            "prioridade": "Alta",
+            "data_abertura": "2026-11-23",
+            "prazo_desejado": "2026-11-28",
+            "comercial_id": "COM-02"
+        },
+        {
+            "solicitacao_id": "SOL-008",
+            "empresa_id": "EMP-002",
+            "tipo": "Atualizacao",
+            "descricao": "Pedido ficticio 08",
+            "prioridade": "Normal",
+            "data_abertura": "2026-11-23",
+            "prazo_desejado": "2026-11-29",
+            "comercial_id": "COM-03"
+        },
+        {
+            "solicitacao_id": "SOL-009",
+            "empresa_id": "EMP-003",
+            "tipo": "Nova analise",
+            "descricao": "Pedido ficticio 09",
+            "prioridade": "Alta",
+            "data_abertura": "2026-11-23",
+            "prazo_desejado": "2026-11-30",
+            "comercial_id": "COM-01"
+        },
+        {
+            "solicitacao_id": "SOL-010",
+            "empresa_id": "EMP-004",
+            "tipo": "Revisao",
+            "descricao": "Pedido ficticio 10",
+            "prioridade": "Normal",
+            "data_abertura": "2026-11-23",
+            "prazo_desejado": "2026-12-01",
+            "comercial_id": "COM-02"
+        },
+        {
+            "solicitacao_id": "SOL-011",
+            "empresa_id": "EMP-005",
+            "tipo": "Atualizacao",
+            "descricao": "Pedido ficticio 11",
+            "prioridade": "Alta",
+            "data_abertura": "2026-11-23",
+            "prazo_desejado": "2026-12-02",
+            "comercial_id": "COM-03"
+        },
+        {
+            "solicitacao_id": "SOL-012",
+            "empresa_id": "EMP-006",
+            "tipo": "Nova analise",
+            "descricao": "Pedido ficticio 12",
+            "prioridade": "Normal",
+            "data_abertura": "2026-11-23",
+            "prazo_desejado": "2026-12-03",
+            "comercial_id": "COM-01"
+        }
+    ],
+    "eventos": [
+        {
+            "evento_id": "EVT-001",
+            "solicitacao_id": "SOL-001",
+            "data_evento": "2026-11-25T09:00:00",
+            "etapa": "Recebida",
+            "motivo": "Atualizacao inicial",
+            "situacao_evento": "Vigente",
+            "riscos_id": "RIS-02"
+        },
+        {
+            "evento_id": "EVT-002",
+            "solicitacao_id": "SOL-002",
+            "data_evento": "2026-11-25T09:00:00",
+            "etapa": "Em analise",
+            "motivo": "Atualizacao inicial",
+            "situacao_evento": "Vigente",
+            "riscos_id": "RIS-01"
+        },
+        {
+            "evento_id": "EVT-003",
+            "solicitacao_id": "SOL-003",
+            "data_evento": "2026-11-25T09:00:00",
+            "etapa": "Aguardando documentos",
+            "motivo": "Documento complementar",
+            "situacao_evento": "Vigente",
+            "riscos_id": "RIS-02"
+        },
+        {
+            "evento_id": "EVT-004",
+            "solicitacao_id": "SOL-004",
+            "data_evento": "2026-11-25T09:00:00",
+            "etapa": "Concluida",
+            "motivo": "Atualizacao inicial",
+            "situacao_evento": "Vigente",
+            "riscos_id": "RIS-01"
+        },
+        {
+            "evento_id": "EVT-005",
+            "solicitacao_id": "SOL-005",
+            "data_evento": "2026-11-25T09:00:00",
+            "etapa": "Recebida",
+            "motivo": "Atualizacao inicial",
+            "situacao_evento": "Vigente",
+            "riscos_id": "RIS-02"
+        },
+        {
+            "evento_id": "EVT-006",
+            "solicitacao_id": "SOL-006",
+            "data_evento": "2026-11-25T09:00:00",
+            "etapa": "Em analise",
+            "motivo": "Atualizacao inicial",
+            "situacao_evento": "Vigente",
+            "riscos_id": "RIS-01"
+        },
+        {
+            "evento_id": "EVT-007",
+            "solicitacao_id": "SOL-007",
+            "data_evento": "2026-11-25T09:00:00",
+            "etapa": "Aguardando documentos",
+            "motivo": "Documento complementar",
+            "situacao_evento": "Vigente",
+            "riscos_id": "RIS-02"
+        },
+        {
+            "evento_id": "EVT-008",
+            "solicitacao_id": "SOL-008",
+            "data_evento": "2026-11-25T09:00:00",
+            "etapa": "Concluida",
+            "motivo": "Atualizacao inicial",
+            "situacao_evento": "Vigente",
+            "riscos_id": "RIS-01"
+        },
+        {
+            "evento_id": "EVT-009",
+            "solicitacao_id": "SOL-009",
+            "data_evento": "2026-11-25T09:00:00",
+            "etapa": "Recebida",
+            "motivo": "Atualizacao inicial",
+            "situacao_evento": "Vigente",
+            "riscos_id": "RIS-02"
+        },
+        {
+            "evento_id": "EVT-010",
+            "solicitacao_id": "SOL-010",
+            "data_evento": "2026-11-25T09:00:00",
+            "etapa": "Em analise",
+            "motivo": "Atualizacao inicial",
+            "situacao_evento": "Vigente",
+            "riscos_id": "RIS-01"
+        },
+        {
+            "evento_id": "EVT-011",
+            "solicitacao_id": "SOL-011",
+            "data_evento": "2026-11-25T09:00:00",
+            "etapa": "Aguardando documentos",
+            "motivo": "Documento complementar",
+            "situacao_evento": "Vigente",
+            "riscos_id": "RIS-02"
+        },
+        {
+            "evento_id": "EVT-012",
+            "solicitacao_id": "SOL-012",
+            "data_evento": "2026-11-25T09:00:00",
+            "etapa": "Concluida",
+            "motivo": "Atualizacao inicial",
+            "situacao_evento": "Vigente",
+            "riscos_id": "RIS-01"
+        },
+        {
+            "evento_id": "EVT-013",
+            "solicitacao_id": "SOL-002",
+            "data_evento": "2026-11-30T10:00:00",
+            "etapa": "Concluida",
+            "motivo": "Evento anulado",
+            "situacao_evento": "Cancelado",
+            "riscos_id": "RIS-01"
+        },
+        {
+            "evento_id": "EVT-014",
+            "solicitacao_id": "SOL-005",
+            "data_evento": "2026-12-03T10:00:00",
+            "etapa": "Concluida",
+            "motivo": "Evento posterior a referencia",
+            "situacao_evento": "Vigente",
+            "riscos_id": "RIS-02"
+        },
+        {
+            "evento_id": "EVT-015",
+            "solicitacao_id": "SOL-001",
+            "data_evento": "2026-11-29T10:00:00",
+            "etapa": "Em analise",
+            "motivo": "Inicio da analise",
+            "situacao_evento": "Vigente",
+            "riscos_id": "RIS-01"
+        }
+    ]
+}
